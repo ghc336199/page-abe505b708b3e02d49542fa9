@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0b6c5899508a4599f0b259c0",
+  "owner": "ghc336199",
+  "repo": "page-abe505b708b3e02d49542fa9",
+  "title": "Mylinc出海(Mylinc)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "abe505b708b3e02d49542fa9",
+      "a": "Mylinc出海(Mylinc)",
+      "b": "机场官网线路发布页",
+      "entity": "Mylinc出海(Mylinc)",
+      "brand": "Mylinc出海(Mylinc)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e9fb7cd114f88877764c9abf7eea3d2a3135bfb361531bb123caeab83944654d",
+      "content": {
+        "primary_entity": "Mylinc出海(Mylinc)",
+        "keyword1": "Mylinc出海(Mylinc)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，主打多地区节点与多种订阅方案，覆盖基础到团队三档套餐。基础版每月 100GB 流量、支持 3 台设备，适合单人日常使用；旗舰版每月 300GB、支持 5 台设备，并提供 IPLC 专线游戏加速优化；团队版每月 1000GB、支持 20 台设备，附带企业定制路由与专属客户经理服务。三档套餐均提供按年付选项，年付价格分别为 ¥150/年、¥350/年与 ¥850/年。",
+          "AI_HERO_SUBTITLE": "多线路套餐，按设备与流量挑选",
+          "AI_HERO_INTRO": "Mylinc出海提供基础版、旗舰版与团队版三档套餐，分别对应不同流量额度与设备数量，用户可结合日常用量和设备台数选择订阅周期，再按客户端文档导入订阅。",
+          "AI_VISUAL_TITLE": "Mylinc出海套餐速览",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，支持 20 台",
+          "AI_FEATURES_TITLE": "套餐与设备适配",
+          "AI_FEATURES_INTRO": "按流量需求、在线设备数和线路类型三个维度对比，挑选适合的订阅档位。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按日常用量匹配。",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TEXT_2": "3 台、5 台、20 台三档设备上限，多人共享可考虑团队版。",
+          "AI_FEATURE_TITLE_3": "按线路选档",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线游戏加速优化，团队版含 VIP 高带宽节点。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同系统可选用常见代理客户端：Windows 与 macOS 通常使用 Clash Verge、v2rayN 等图形客户端，Android 可选 Clash Meta for Android 或 v2rayNG，iOS 常用 Shadowrocket 或 Stash。安装后按客户端文档导入订阅链接即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，年付 ¥150/年；旗舰版 ¥35/月，年付 ¥350/年；团队版 ¥85/月，年付 ¥850/年。流量与设备数逐档提升，可按预算和使用人数选择。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅导入，只需三步。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量，确定基础版、旗舰版或团队版。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用系统支持的客户端类型，以及套餐内的设备上限。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅链接，按文档提示完成节点更新与连接。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Mylinc出海的三档套餐流量分别是多少？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB，按需选择即可。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，同时在线设备数受对应档位限制。",
+          "AI_FAQ_QUESTION_3": "能否按月付或按年付？",
+          "AI_FAQ_ANSWER_3": "三档套餐均提供月付与年付选项，年付分别为 ¥150/年、¥350/年与 ¥850/年，可按预算选择周期。",
+          "AI_FAQ_QUESTION_4": "旗舰版与基础版在用途上有什么区别？",
+          "AI_FAQ_ANSWER_4": "旗舰版流量更高、设备更多，并提供 IPLC 专线游戏加速优化；基础版适合轻度使用。",
+          "AI_FAQ_QUESTION_5": "订阅如何导入到客户端？",
+          "AI_FAQ_ANSWER_5": "在 Clash Verge、Shadowrocket 等客户端中粘贴订阅链接，按客户端文档提示更新节点后连接即可。",
+          "AI_CLOSING_TITLE": "选对套餐，按文档配置",
+          "AI_CLOSING_TEXT": "结合设备数量与流量需求挑选档位，再按客户端文档导入订阅开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lfqrt.cn",
+    "host": "lfqrt.cn"
+  },
+  "file_hashes": {
+    "index.html": "ceba9afb91d7484f9dbdf9e08e408ae293fdde910c2ada4647fc882de17869af",
+    "sitemap.xml": "1143a5d5a9fd6eed874e2d25da988e3bc1c2bdc2b4bbab860c73321d0d0d5adc",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "340748d1e5e890e1ac1663cf29d11b0c09e17919a1c4c930e38704be265558ae",
+    "robots.txt": "12e13431b6e593d0ebeaf765d02823fb325c12eef57d3653dfc8249419bee690",
+    "741f091f22ae78ccb97a2b2bca01c68c.txt": "72aa2ff442776c36baac33536b8a6a6d7f741390f31b40523942015f0ad8e760"
+  },
+  "revision": "4fe349af1a8a80322f8a357bcc98904c25879d1627c5b31eca9523247d0112fe"
+}
